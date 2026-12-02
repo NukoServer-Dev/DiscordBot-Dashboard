@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { House, LayoutGrid, Link, User2 } from "lucide-react";
+import { House, LayoutGrid, Link, RobotArm, User2 } from "lucide-react";
 
 import { HeaderItem } from "@/types/HeaderItems";
 
@@ -76,6 +76,8 @@ export default function Header({ items }: { items: HeaderItem[] }) {
                         href="/"
                         className="flex items-center gap-3 group"
                     >
+                        <RobotArm />
+
                         <div className="flex flex-col">
                             <h1 className="text-xl md:text-2xl font-bold tracking-tight leading-tight">
                                 DiscordBotダッシュボード

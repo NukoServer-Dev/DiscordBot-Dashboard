@@ -39,7 +39,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     sidebaritems.push({
       name: "PurgeMe",
       icon: <Trash />,
-      link: "/"
+      link: "/dashboard/purge-me"
     })
   }
 
